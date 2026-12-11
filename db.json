@@ -1,0 +1,63 @@
+{
+    "store_info": [
+        {
+            "id": 1,
+            "name": "Coffee R Us",
+            "description": "A cozy coffee shop serving the best brews in town.",
+            "phone": "+254-741-497383",
+            "email": "info@coffeerus.com"
+        }
+    ],
+    "coffee": [
+        {
+            "id": 1,
+            "name": "Espresso",
+            "description": "A strong and bold coffee made by forcing hot water through finely-ground coffee beans.",
+            "origin": "Ethiopia",
+            "price": 2.50,
+            "image": "https://example.com/images/espresso.jpg"
+        },
+        {
+            "id": 2,
+            "name": "Cappuccino",
+            "description": "A classic Italian coffee drink made with equal parts espresso, steamed milk, and frothed milk.",
+            "origin": "Italy",
+            "price": 3.00,
+            "image": "https://example.com/images/cappuccino.jpg"
+        },
+        {
+            "id": 3,
+            "name": "Latte",
+            "description": "A creamy coffee drink made with espresso and steamed milk, topped with a small amount of frothed milk.",
+            "origin": "Italy",
+            "price": 3.50,
+            "image": "https://example.com/images/latte.jpg"
+        },
+        {
+            "id": 4,
+            "name": "Americano",
+            "description": "A simple coffee drink made by diluting espresso with hot water.",
+            "origin": "United States",
+            "price": 2.00,
+            "image": "https://example.com/images/americano.jpg"
+        },
+        {
+            "id": 5,
+            "name": "Mocha",
+            "description": "A chocolate-flavored coffee drink made with espresso, steamed milk, and chocolate syrup.",
+            "origin": "Yemen",
+            "price": 4.00,
+            "image": "https://example.com/images/mocha.jpg"
+        },
+        {
+            "id": 6,
+            "name": "Macchiato",
+            "description": "A coffee drink made with espresso and a small amount of frothed milk.",
+            "origin": "Italy",
+            "price": 3.00,
+            "image": "https://example.com/images/macchiato.jpg"
+        }
+    ]
+    
+
+}
