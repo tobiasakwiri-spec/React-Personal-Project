@@ -64,7 +64,7 @@ export default function AdminPortal({
                 type="number"
                 step="0.01"
                 placeholder="Price"
-                value={formData}
+                value={formData.price}
                 onChange={handleChange}
                 required
                 />
@@ -81,8 +81,8 @@ export default function AdminPortal({
                         <input
                         type="number"
                         step="0.01"
-                        aria-label={"Price for ${coffee.name}"}
-                        defaultValue={coffee.price}
+                        aria-label = {`Price for ${coffee.name}`}
+                        defaultValue = {coffee.price}
                         onBlur={(e) =>
                             onUpdateCoffee(coffee.id, { price: parseFloat(e.target.value) })
                         }
