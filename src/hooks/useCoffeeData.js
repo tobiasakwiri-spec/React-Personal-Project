@@ -22,7 +22,7 @@ export function useCoffeeData() {
     ])
     .then(([coffeeData, storeData]) => {
         setCoffees(coffeeData);
-        setStoreInfo(Array.isArray(storeData) ? storeData[0] : st);
+        setStoreInfo(Array.isArray(storeData) ? storeData[0] : storeData);
         setLoading(false);
     })
     .catch((err) => {
