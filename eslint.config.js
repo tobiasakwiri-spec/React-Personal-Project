@@ -18,10 +18,6 @@ export default [
         expect: 'readonly',
         vi: 'readonly',
         beforeEach: 'readonly',
-      },
-
-      parserOptions: {
-        ecmaVersion: 'latest',
         ecmaFeatures: { jsx: true },
         sourceType: 'module',
       },
